@@ -5,7 +5,7 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows_|_Android_(PWA)-green)
 ![Privacy](https://img.shields.io/badge/Datos-Cifrados_de_extremo_a_extremo-success)
 
-**Jinsei** es tu espacio personal para organizar dinero, salud, calendario, tareas, notas y hábitos. Funciona en el ordenador y en el móvil, también sin conexión, en español, inglés y valenciano.
+**Jinsei** es tu espacio personal para organizar finanzas, salud, calendario, tareas, notas y hábitos. Funciona en el ordenador y en el móvil, también sin conexión, en español, inglés y valenciano.
 
 **Tus datos son tuyos.** Se cifran en tu dispositivo antes de salir y se guardan en **tu propia cuenta gratuita de Cloudflare**. Quien creó Jinsei (camu.dev) no tiene acceso a ellos ni a tu cuenta. Sin publicidad ni telemetría.
 

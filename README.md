@@ -72,8 +72,5 @@ Jinsei está **en desarrollo activo**. Aún no ha pasado una revisión legal ni 
 ## Aviso legal
 Uso personal, «tal cual» y sin garantía de ningún tipo. Todos los derechos reservados © camu.dev. Ver [LICENSE.txt](LICENSE.txt).
 
-## Contacto
-[GitHub · camu-al](https://github.com/camu-al)
-
 ## English summary
 Jinsei is a personal, single-user app (money, health, calendar, notes, habits) with end-to-end encryption. You install your own copy in your own free Cloudflare account: download the ZIP from Releases, double-click `Instalar.cmd` (Windows, needs Node.js) and follow the guided steps. If you lose your password and 24 recovery words your data cannot be recovered. Personal use only; all rights reserved; provided "as is".

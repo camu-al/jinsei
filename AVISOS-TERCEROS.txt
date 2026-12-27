@@ -1,0 +1,16 @@
+JINSEI — AVISOS DE TERCEROS
+
+Jinsei incluye o consulta el siguiente material de terceros. Cada uno conserva su licencia y a sus autores.
+
+INCLUIDO EN LA APLICACIÓN
+- React y React DOM — licencia MIT — © sus autores (react.dev).
+- @noble/hashes — licencia MIT — © Paul Miller (github.com/paulmillr/noble-hashes).
+- Inter (tipografía, paquete @fontsource-variable/inter) — SIL Open Font License 1.1 — © The Inter Project Authors (rsms.me/inter).
+Los textos completos de estas licencias están en los repositorios indicados.
+
+SERVICIOS EXTERNOS OPCIONALES (consultados desde tu navegador)
+- Open Food Facts (openfoodfacts.org): búsqueda de alimentos y códigos de barras, solo si la activas. Base de datos bajo licencia ODbL, contenido bajo DbCL y fotos de producto bajo CC BY-SA. Los datos son colaborativos y pueden contener errores; no los uses con fines médicos.
+- free-exercise-db (github.com/yuhonas/free-exercise-db), servido por jsDelivr (cdn.jsdelivr.net): lista e imágenes de ejercicios. Los datos del proyecto están bajo The Unlicense (dominio público); las imágenes provienen de un proyecto anterior y su titularidad no está aclarada por el proyecto. Jinsei no las incluye ni las redistribuye: tu navegador las carga directamente y puedes desactivarlas en el detalle de un ejercicio.
+Estos servicios reciben tu dirección IP al consultarlos y aplican sus propias políticas.
+
+Las marcas y nombres citados pertenecen a sus titulares.

@@ -5,32 +5,80 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows_|_Android_(PWA)-green)
 ![Privacy](https://img.shields.io/badge/Datos-Cifrados_de_extremo_a_extremo-success)
 
-**Jinsei** es tu espacio personal para organizar finanzas, salud, calendario, tareas, notas y hábitos. Funciona en el ordenador y en el móvil, también sin conexión, en español, inglés y valenciano.
+**Jinsei** es tu espacio personal para organizar finanzas, salud, calendario, tareas, notas y hábitos. Funciona en el ordenador y en el móvil, en español, inglés y valenciano. Es **gratuita y de uso personal**: no se vende ni se cobra, y no se comparten datos con nadie.
 
 **Tus datos son tuyos.** Se cifran en tu dispositivo antes de salir y se guardan en **tu propia cuenta gratuita de Cloudflare**. Quien creó Jinsei (camu.dev) no tiene acceso a ellos ni a tu cuenta. Sin publicidad ni telemetría.
 
 ### [Descargar el instalador](../../releases)
 
-> Jinsei es de uso personal y se entrega «tal cual», sin garantía. Todos los derechos reservados (ver [LICENSE.txt](LICENSE.txt)). El código fuente no se distribuye.
+> Jinsei es de uso personal y se entrega «tal cual», sin garantía. Todos los derechos reservados sobre el software (ver [LICENSE.txt](LICENSE.txt)). El código fuente no se distribuye. Material de terceros en [AVISOS-TERCEROS.txt](AVISOS-TERCEROS.txt).
 
 ---
 
+## Así se ve
+Capturas con datos de ejemplo (no son datos reales).
+
+**Escritorio**
+
+| Hoy | Finanzas |
+|---|---|
+| ![Hoy](capturas/escritorio-hoy.png) | ![Finanzas](capturas/escritorio-finanzas.png) |
+
+| Organizar | Calendario |
+|---|---|
+| ![Organizar](capturas/escritorio-organizar.png) | ![Calendario](capturas/escritorio-calendario.png) |
+
+| Gimnasio | Rutinas |
+|---|---|
+| ![Gimnasio](capturas/escritorio-gimnasio.png) | ![Rutinas](capturas/escritorio-rutinas.png) |
+
+| Personalizar |
+|---|
+| ![Personalizar](capturas/escritorio-personalizar.png) |
+
+**Móvil**
+
+| Bienvenida | Hoy | Finanzas | Gimnasio | Rutinas |
+|---|---|---|---|---|
+| ![Bienvenida](capturas/movil-bienvenida.png) | ![Hoy](capturas/movil-hoy.png) | ![Finanzas](capturas/movil-finanzas.png) | ![Gimnasio](capturas/movil-gimnasio.png) | ![Rutinas](capturas/movil-rutinas.png) |
+
 ## Funcionalidades
 
-### Organización personal
-- Dinero, salud, calendario, tareas, notas y hábitos.
-- Perfil con nombre e imagen, idioma (español, inglés, valenciano) y moneda (EUR, USD).
-- Tema claro y oscuro.
+### Tu espacio, a tu manera
+- **Elige qué usar:** en la primera apertura una bienvenida te deja activar solo los módulos que quieras; los demás no salen en el menú. Se cambia cuando quieras en Ajustes → Personalizar.
+- **Menú inferior del móvil a tu gusto** y **paneles de «Hoy» configurables** (dinero, tareas, agenda, hábitos, entrenamiento, nutrición…), con su orden.
+- Captura rápida con el botón «+», buscador y paleta de comandos.
+- Español, inglés y valenciano; tema claro y oscuro; moneda EUR o USD.
+
+### Finanzas
+- Movimientos, cuentas, presupuestos, ahorro y recurrentes, con importes exactos (sin decimales flotantes).
+
+### Salud
+- **Gimnasio:** rutinas editables (empezar, editar, duplicar, eliminar), entrenamiento con cronómetro de descanso configurable (60, 90, 120 o 180 s), y al entrenar ves lo que hiciste la última vez en cada serie. Récords, progresión por ejercicio, volumen, series y racha semanal; grupos musculares; imágenes de ejercicios; importar tu historial desde Hevy o Strong (CSV) y exportar/importar rutinas.
+- **Nutrición:** diario por comidas, objetivos de calorías y macros, alimentos propios y recetas, y agua del día. Búsqueda de alimentos y escáner de códigos de barras con Open Food Facts, **opcionales y desactivados hasta que los actives**.
+- Sueño, peso y actividad.
+
+### Organización y vida
+- Tareas, proyectos, bandeja de entrada, calendario y agenda, notas y diario, hábitos y rutinas.
 
 ### Seguridad y privacidad
-- Cifrado de extremo a extremo con tu contraseña y **24 palabras de recuperación**.
+- Cifrado de extremo a extremo con tu contraseña y **24 palabras de recuperación**: el servidor solo guarda datos cifrados.
 - Acceso a tu app protegido con tu correo y un segundo factor (Cloudflare Access).
 - Desbloqueo rápido opcional con huella, cara o PIN, según tu dispositivo.
-- Copias de seguridad cifradas descargables.
+- Copias de seguridad cifradas descargables y restaurables.
+- Sin publicidad, analítica ni rastreadores.
 
 ### Multiplataforma
 - Aplicación web instalable (PWA) en Windows y Android.
-- Funciona sin conexión.
+
+### Servicios externos opcionales
+Solo si los usas, tu navegador contacta con **Open Food Facts** (alimentos y códigos de barras) y con **jsDelivr** (imágenes de ejercicios del proyecto free-exercise-db). Reciben tu dirección IP y lo que buscas, nunca tus datos guardados. Las imágenes se pueden desactivar en el detalle de un ejercicio.
+
+### ¿Qué es lo que se instala?
+Jinsei se instala **en tu propia cuenta de Cloudflare**: una web estática, un pequeño programa de servidor (un Worker) y una base de datos (D1) que hace de buzón de datos ya cifrados. Quien creó Jinsei no tiene acceso a ello. Es solo tuyo.
+
+### Aviso importante
+Jinsei es una herramienta de registro personal. **No ofrece consejo médico, nutricional, deportivo, financiero ni fiscal.** Los valores de alimentos de bases externas pueden tener errores: comprueba siempre la etiqueta, sobre todo si tienes alergias.
 
 ---
 
@@ -70,7 +118,7 @@ En Ajustes → Seguridad puedes entrar con huella, cara o PIN. Depende de tu dis
 Jinsei está **en desarrollo activo**. Aún no ha pasado una revisión legal ni una auditoría de seguridad independiente: úsala bajo tu responsabilidad y mantén siempre copias de seguridad.
 
 ## Aviso legal
-Uso personal, «tal cual» y sin garantía de ningún tipo. Todos los derechos reservados © camu.dev. Ver [LICENSE.txt](LICENSE.txt).
+Gratuita, de uso personal, «tal cual» y sin garantía. Todos los derechos reservados sobre el software © camu.dev. Ver [LICENSE.txt](LICENSE.txt) y [AVISOS-TERCEROS.txt](AVISOS-TERCEROS.txt).
 
 ## English summary
 Jinsei is a personal, single-user app (money, health, calendar, notes, habits) with end-to-end encryption. You install your own copy in your own free Cloudflare account: download the ZIP from Releases, double-click `Instalar.cmd` (Windows, needs Node.js) and follow the guided steps. If you lose your password and 24 recovery words your data cannot be recovered. Personal use only; all rights reserved; provided "as is".

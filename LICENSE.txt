@@ -1,6 +1,12 @@
-Jinsei — Copyright (c) camu.dev. Todos los derechos reservados.
+JINSEI — LICENCIA DE USO
 
-Se te concede una licencia personal, no exclusiva e intransferible para instalar y usar esta aplicación en tu propia cuenta. No está permitido copiarla para distribuirla, venderla, alquilarla, sublicenciarla, descompilarla ni crear obras derivadas.
-La aplicación se entrega «tal cual», sin garantía. No hay recuperación de datos si pierdes tu contraseña y tus 24 palabras.
+Jinsei © camu.dev. Todos los derechos reservados sobre el software de Jinsei.
 
-[BORRADOR pendiente de revisión legal antes de distribuir.]
+1. Gratuita. Jinsei se ofrece sin coste. Quien la distribuye no cobra por ella ni ofrece servicio de pago.
+2. Qué puedes hacer. Se te concede una licencia personal, no exclusiva e intransferible para instalar y usar Jinsei en tu propia cuenta, para organizar tu vida personal.
+3. Qué no puedes hacer. Copiarla para distribuirla, venderla, alquilarla, sublicenciarla, descompilarla ni crear obras derivadas.
+4. Tus datos. Se guardan cifrados en tu propia cuenta de Cloudflare. Quien creó Jinsei no tiene acceso a ellos ni a tu cuenta. Eres responsable de tu contraseña, de las 24 palabras de recuperación y de tus copias de seguridad: si pierdes la contraseña y las 24 palabras, los datos no se pueden recuperar.
+5. Sin garantía. Jinsei se entrega «tal cual», sin garantía de ningún tipo, y en la medida que permita la ley, quien la creó no responde de pérdidas de datos ni de daños derivados de su uso.
+6. No es consejo profesional. Jinsei es una herramienta de registro personal. No ofrece consejo médico, nutricional, deportivo, financiero ni fiscal, ni es software oficial de facturación o contabilidad. Los valores nutricionales de bases externas pueden contener errores: comprueba siempre la etiqueta.
+7. Terceros. Jinsei incluye o consulta material de terceros con sus propias licencias (ver AVISOS-TERCEROS.txt). Esas licencias siguen vigentes y prevalecen para ese material.
+8. Cumplimiento de la ley. Esta licencia no limita los derechos que la ley te reconoce como consumidor.

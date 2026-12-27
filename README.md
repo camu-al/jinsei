@@ -42,16 +42,17 @@ Capturas con datos de ejemplo (no son datos reales).
 |---|---|---|---|
 | ![Bienvenida](capturas/movil-bienvenida.png) | ![Hoy](capturas/movil-hoy.png) | ![Finanzas](capturas/movil-finanzas.png) | ![Calendario](capturas/movil-calendario.png) |
 
-| Gimnasio | Rutinas | Nutrición |
-|---|---|---|
-| ![Gimnasio](capturas/movil-gimnasio.png) | ![Rutinas](capturas/movil-rutinas.png) | ![Nutrición](capturas/movil-nutricion.png) |
+| Gimnasio | Rutinas | Nutrición | Personalizar «Hoy» |
+|---|---|---|---|
+| ![Gimnasio](capturas/movil-gimnasio.png) | ![Rutinas](capturas/movil-rutinas.png) | ![Nutrición](capturas/movil-nutricion.png) | ![Personalizar](capturas/movil-personalizar.png) |
 
 ## Funcionalidades
 
 ### Tu espacio, a tu manera
 - **Elige qué usar:** en la primera apertura una bienvenida te deja activar solo los módulos que quieras; los demás no salen en el menú. Se cambia cuando quieras en Ajustes → Personalizar.
 - **«Hoy» como centro de control:** saludo, resumen del día (tareas, hábitos y próximo evento), accesos rápidos y paneles de cada módulo (dinero, tareas, agenda, hábitos, entrenamiento, nutrición…).
-- **Diseñador de «Hoy»** (Ajustes → Personalizar): una vista previa en vivo, en móvil y en escritorio, donde **arrastras los paneles** para ordenarlos, cambias su **ancho** (1/3, 1/2, 2/3 o completo), los ocultas o los vuelves a añadir, y eliges la barra inferior del móvil. No se guarda nada hasta que lo confirmas.
+- **Diseñador de «Hoy»** (Ajustes → Personalizar): una vista previa en vivo, en móvil y en escritorio, donde **arrastras los paneles** para ordenarlos, cambias su **ancho** (1/3, 1/2, 2/3 o completo), los ocultas o los vuelves a añadir, y eliges la barra inferior del móvil. Para el **móvil** eliges también si cada panel va a **una o dos columnas** y **cuántos elementos** enseñan las listas. No se guarda nada hasta que lo confirmas.
+- **Tamaño de la interfaz** (Ajustes → Personalizar): Pequeño, Normal, Grande o Muy grande. Escala textos, botones, iconos y espacios a la vez y se guarda en cada dispositivo, así que el móvil y el ordenador pueden tener tamaños distintos.
 - Un color propio por módulo, tarjetas más limpias y navegación pensada para el móvil (barra inferior flotante, pestañas en una sola fila).
 - Captura rápida con el botón «+», buscador y paleta de comandos.
 - Español, inglés y valenciano; tema claro y oscuro; moneda EUR o USD.

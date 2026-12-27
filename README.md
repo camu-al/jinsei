@@ -32,21 +32,27 @@ Capturas con datos de ejemplo (no son datos reales).
 |---|---|
 | ![Gimnasio](capturas/escritorio-gimnasio.png) | ![Rutinas](capturas/escritorio-rutinas.png) |
 
-| Personalizar |
-|---|
-| ![Personalizar](capturas/escritorio-personalizar.png) |
+| Nutrición | Personalizar «Hoy» |
+|---|---|
+| ![Nutrición](capturas/escritorio-nutricion.png) | ![Personalizar](capturas/escritorio-personalizar.png) |
 
 **Móvil**
 
-| Bienvenida | Hoy | Finanzas | Gimnasio | Rutinas |
-|---|---|---|---|---|
-| ![Bienvenida](capturas/movil-bienvenida.png) | ![Hoy](capturas/movil-hoy.png) | ![Finanzas](capturas/movil-finanzas.png) | ![Gimnasio](capturas/movil-gimnasio.png) | ![Rutinas](capturas/movil-rutinas.png) |
+| Bienvenida | Hoy | Finanzas | Calendario |
+|---|---|---|---|
+| ![Bienvenida](capturas/movil-bienvenida.png) | ![Hoy](capturas/movil-hoy.png) | ![Finanzas](capturas/movil-finanzas.png) | ![Calendario](capturas/movil-calendario.png) |
+
+| Gimnasio | Rutinas | Nutrición |
+|---|---|---|
+| ![Gimnasio](capturas/movil-gimnasio.png) | ![Rutinas](capturas/movil-rutinas.png) | ![Nutrición](capturas/movil-nutricion.png) |
 
 ## Funcionalidades
 
 ### Tu espacio, a tu manera
 - **Elige qué usar:** en la primera apertura una bienvenida te deja activar solo los módulos que quieras; los demás no salen en el menú. Se cambia cuando quieras en Ajustes → Personalizar.
-- **Menú inferior del móvil a tu gusto** y **paneles de «Hoy» configurables** (dinero, tareas, agenda, hábitos, entrenamiento, nutrición…), con su orden.
+- **«Hoy» como centro de control:** saludo, resumen del día (tareas, hábitos y próximo evento), accesos rápidos y paneles de cada módulo (dinero, tareas, agenda, hábitos, entrenamiento, nutrición…).
+- **Diseñador de «Hoy»** (Ajustes → Personalizar): una vista previa en vivo, en móvil y en escritorio, donde **arrastras los paneles** para ordenarlos, cambias su **ancho** (1/3, 1/2, 2/3 o completo), los ocultas o los vuelves a añadir, y eliges la barra inferior del móvil. No se guarda nada hasta que lo confirmas.
+- Un color propio por módulo, tarjetas más limpias y navegación pensada para el móvil (barra inferior flotante, pestañas en una sola fila).
 - Captura rápida con el botón «+», buscador y paleta de comandos.
 - Español, inglés y valenciano; tema claro y oscuro; moneda EUR o USD.
 
@@ -54,12 +60,12 @@ Capturas con datos de ejemplo (no son datos reales).
 - Movimientos, cuentas, presupuestos, ahorro y recurrentes, con importes exactos (sin decimales flotantes).
 
 ### Salud
-- **Gimnasio:** rutinas editables (empezar, editar, duplicar, eliminar), entrenamiento con cronómetro de descanso configurable (60, 90, 120 o 180 s), y al entrenar ves lo que hiciste la última vez en cada serie. Récords, progresión por ejercicio, volumen, series y racha semanal; grupos musculares; imágenes de ejercicios; importar tu historial desde Hevy o Strong (CSV) y exportar/importar rutinas.
-- **Nutrición:** diario por comidas, objetivos de calorías y macros, alimentos propios y recetas, y agua del día. Búsqueda de alimentos y escáner de códigos de barras con Open Food Facts, **opcionales y desactivados hasta que los actives**.
+- **Gimnasio:** rutinas editables (empezar, editar, duplicar, eliminar) y entrenamiento con una barra fija (tiempo, volumen, series y «Finalizar» siempre a mano), cronómetro de descanso configurable (60, 90, 120 o 180 s), opciones de cada ejercicio plegadas (notas, descanso, superserie, RPE) y lo que hiciste la última vez en cada serie. Récords, progresión por ejercicio, volumen, series y racha semanal; grupos musculares; imágenes de ejercicios; importar tu historial desde Hevy o Strong (CSV) y exportar/importar rutinas.
+- **Nutrición:** diario por comidas con un arranque claro cuando aún no hay datos, objetivos de calorías y macros, alimentos propios y recetas, y agua del día. Búsqueda de alimentos y escáner de códigos de barras con Open Food Facts, **opcionales y desactivados hasta que los actives**.
 - Sueño, peso y actividad.
 
 ### Organización y vida
-- Tareas, proyectos, bandeja de entrada, calendario y agenda, notas y diario, hábitos y rutinas.
+- Tareas, proyectos, bandeja de entrada, calendario y agenda (en el móvil, desliza para cambiar de mes), notas y diario, hábitos y rutinas.
 
 ### Seguridad y privacidad
 - Cifrado de extremo a extremo con tu contraseña y **24 palabras de recuperación**: el servidor solo guarda datos cifrados.
